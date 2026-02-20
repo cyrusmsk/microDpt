@@ -1,0 +1,16 @@
+.dub
+docs.json
+__dummy.html
+docs/
+/microdpt
+microdpt.so
+microdpt.dylib
+microdpt.dll
+microdpt.a
+microdpt.lib
+microdpt-test-*
+*.exe
+*.pdb
+*.o
+*.obj
+*.lst

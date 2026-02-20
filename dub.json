@@ -1,0 +1,9 @@
+{
+	"authors": [
+		"Sergei Giniatulin"
+	],
+	"copyright": "Copyright © 2026, Sergei Giniatulin",
+	"description": "D port of Karpathy's microgpt",
+	"license": "MIT",
+	"name": "microdpt"
+}
